@@ -3,9 +3,9 @@ const hasil = document.getElementById("hasil");
 const riwayat = document.getElementById("pemenang");
 
 // SOUND
-const soundSpin = new Audio("soundd/sound undi.mp4");
-const soundWin = new Audio("soundd/sound win.mp4");
-const soundNatal = new Audio("soundd/sound natal.mp4");
+const soundSpin = new Audio("sound undi.mp4");
+const soundWin = new Audio("sound win.mp4");
+const soundNatal = new Audio("sound natal.mp4");
 
 soundSpin.loop = true;
 soundNatal.loop = true;
